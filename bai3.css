@@ -1,0 +1,25 @@
+.main{
+   border:  1px solid black;
+   width: 500px;
+   font-size: larger;
+  
+
+}
+.main .title::before{
+    content: "⭐";
+     padding-left: 20px;
+}
+.main .one{
+    color:#1eff29 ;
+     padding-left: 20px;
+}
+.main .two{
+     padding-left: 20px;
+}
+.main .three{
+     padding-left: 20px;
+}
+.main .anh{
+    width: 500px;
+
+}

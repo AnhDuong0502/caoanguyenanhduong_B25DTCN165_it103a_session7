@@ -1,0 +1,53 @@
+
+form{
+    border: 1px solid black;
+    width: 600px;
+    height: 750px;
+    padding-left: 20px;
+    font-size: large;
+    color: #00695C;
+   
+}
+h1{
+    text-align: center;
+}
+#name{
+    border-radius: 5px;
+    width: 580px;
+    height: 30px;
+    
+}
+#email{
+    border-radius: 5px;
+    width: 580px;
+    height: 30px;
+}
+#service{
+    border-radius: 5px;
+    width: 590px;
+    height: 40px;
+}
+#attitude{
+    border-radius: 5px;
+    width: 590px;
+    height: 40px;
+}
+#content{
+    border-radius: 5px;
+    width: 590px;
+    height: 150px;
+}
+.nut{
+    font-size: large;
+    border:none;
+    border-radius: 5px;
+    color: white;
+    background-color: #039281;
+    width: 580px;
+    height: 40px;
+     margin-top: 20px;
+}
+div{
+
+     margin-top: 20px;
+}

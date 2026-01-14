@@ -1,0 +1,17 @@
+.main{
+    background-color: #F4F9F7;
+    display: flex;
+    font-family: "Poppins";
+    width: 900px ;
+}
+.box{
+    width: 250px;
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    background-color: white;
+}
+.title{
+    color: #3a7bdc;
+}

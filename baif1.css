@@ -1,0 +1,22 @@
+.banner{
+  width: 100vw;
+  height: 150px;
+  background-color: #1eff29;
+  color: black;
+
+  position: relative;
+}
+
+.banner h1{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+}
+ p{
+margin: 10px;
+ text-align: center;
+    
+  
+}
